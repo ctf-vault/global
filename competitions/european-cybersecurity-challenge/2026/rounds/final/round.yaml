@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: final
+competition_id: european-cybersecurity-challenge
+edition_year: 2026
+division_id: null
+name: ECSC 2026 Final
+original_name: null
+sequence: 1
+type: final
+delivery: onsite
+description: European final contested by national teams.
+dates:
+  start: '2026-10-12'
+  end: '2026-10-16'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: ECSC 2026 official listing
+  url: https://ecsc.eu/
+  type: official_website
+  accessed: '2026-12-19'
+verification: corroborated
+notes: National competitions select the players who represent their countries at the European final.

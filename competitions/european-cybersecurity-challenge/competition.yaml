@@ -1,0 +1,35 @@
+schema_version: '1.0'
+id: european-cybersecurity-challenge
+name: European Cyber Security Challenge
+country: GLOBAL
+organizer:
+  name: European Union Agency for Cybersecurity (ENISA)
+  website: https://www.enisa.europa.eu/
+website: https://ecsc.eu/
+description: The European Cyber Security Challenge is an annual cybersecurity championship that brings together young talent from European countries through national competitions and a pan-European final.
+metadata:
+  established_year: 2014
+  recurring: true
+  formats:
+  - jeopardy
+  - attack-defense
+status: active
+verification: corroborated
+references:
+- title: European Cyber Security Challenge official site
+  url: https://ecsc.eu/
+  type: official_website
+  accessed: '2026-12-19'
+- title: About ECSC
+  url: https://ecsc.eu/about
+  type: official_website
+  accessed: '2026-12-19'
+- title: ECSC past editions
+  url: https://ecsc.eu/past-editions
+  type: official_website
+  accessed: '2026-12-19'
+- title: ENISA European Cyber Security Challenge page
+  url: https://www.enisa.europa.eu/topics/skills-and-competences/skills-development/european-cybersecurity-challenge-ecsc
+  type: official_website
+  accessed: '2026-12-19'
+notes: Official past editions begin in 2014. The event is an ENISA initiative with a pan-European layer added to national competitions. No challenge materials have been imported.
