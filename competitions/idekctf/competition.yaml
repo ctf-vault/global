@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: idekctf
+name: idekCTF
+country: GLOBAL
+organizer:
+  name: idek
+  website: null
+website: https://ctf.idek.team/
+description: idekCTF is a capture-the-flag competition organised by idek. The archive contains 4 edition(s), from 2021 to 2025.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/700/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1512
+  url: https://ctftime.org/event/1512/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1839
+  url: https://ctftime.org/event/1839/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2304
+  url: https://ctftime.org/event/2304/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2746
+  url: https://ctftime.org/event/2746/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/idekCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country could not be determined from CTFtime organiser affiliations; classified as global (global).

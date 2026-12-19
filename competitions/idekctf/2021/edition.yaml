@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: idekctf-2021
+competition_id: idekctf
+year: 2021
+name: idekCTF 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-12-11'
+  end: '2021-12-13'
+statistics:
+  participant_count: 40
+  challenge_count: null
+references:
+- title: CTFtime event 1512
+  url: https://ctftime.org/event/1512/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/idekCTF/2021
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

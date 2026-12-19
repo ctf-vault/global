@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: idekctf-2023
+competition_id: idekctf
+year: 2023
+name: idekCTF 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-01-13'
+  end: '2023-01-15'
+statistics:
+  participant_count: 149
+  challenge_count: null
+references:
+- title: CTFtime event 1839
+  url: https://ctftime.org/event/1839/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/idekCTF/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
