@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: jailctf-2026
+competition_id: jailctf
+year: 2026
+name: JailCTF 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-07-24'
+  end: '2026-07-27'
+statistics:
+  participant_count: 168
+  challenge_count: null
+references:
+- title: CTFtime event 3286
+  url: https://ctftime.org/event/3286/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/JailCTF/2026
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

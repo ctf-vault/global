@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: jailctf
+name: JailCTF
+country: GLOBAL
+organizer:
+  name: jailctf
+  website: null
+website: https://ctf.pyjail.club/
+description: JailCTF is a capture-the-flag competition organised by jailctf. The archive contains 3 edition(s), from 2024 to 2026.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1152/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2450
+  url: https://ctftime.org/event/2450/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2737
+  url: https://ctftime.org/event/2737/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3286
+  url: https://ctftime.org/event/3286/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/JailCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country manually reviewed and corrected.
