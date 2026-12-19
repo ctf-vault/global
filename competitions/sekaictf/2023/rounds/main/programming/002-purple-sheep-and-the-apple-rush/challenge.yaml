@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: sekaictf-2023-main-programming-002
+name: Purple_Sheep_And_The_Apple_Rush
+slug: 002-purple-sheep-and-the-apple-rush
+original_name: Purple_Sheep_And_The_Apple_Rush
+competition_id: sekaictf
+edition_year: 2023
+division_id: null
+round_id: main
+category: programming
+original_category: ppc
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/SekaiCTF/2023/ppc/Purple_Sheep_And_The_Apple_Rush
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

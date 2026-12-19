@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: sekaictf
+name: SekaiCTF
+country: GLOBAL
+organizer:
+  name: Project Sekai
+  website: null
+website: https://ctf.sekai.team/
+description: SekaiCTF is a capture-the-flag competition organised by Project Sekai. The archive contains 5 edition(s), from 2022 to 2026.
+metadata:
+  established_year: 2022
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/769/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1619
+  url: https://ctftime.org/event/1619/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1923
+  url: https://ctftime.org/event/1923/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2243
+  url: https://ctftime.org/event/2243/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2683
+  url: https://ctftime.org/event/2683/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3113
+  url: https://ctftime.org/event/3113/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SekaiCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country could not be determined from CTFtime organiser affiliations; classified as global (global).
