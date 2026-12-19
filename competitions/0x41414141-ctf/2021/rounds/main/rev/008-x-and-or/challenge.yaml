@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: 0x41414141-ctf-2021-main-rev-008
+name: x-and-or
+slug: 008-x-and-or
+original_name: x-and-or
+competition_id: 0x41414141-ctf
+edition_year: 2021
+division_id: null
+round_id: main
+category: rev
+original_category: rev
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/0x41414141/2021/rev/x-and-or
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

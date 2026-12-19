@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: 0x41414141-ctf
+name: '0x41414141'
+country: GLOBAL
+organizer:
+  name: xor and the half adder
+  website: null
+website: https://ctf.offshift.io/
+description: 0x41414141 is a capture-the-flag competition organised by xor and the half adder. The archive contains 1 edition(s), from 2021 to 2021.
+metadata:
+  established_year: 2021
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/576/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1249
+  url: https://ctftime.org/event/1249/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/0x41414141
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country manually reviewed and corrected.

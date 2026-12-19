@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: 0x41414141-ctf-2021
+competition_id: 0x41414141-ctf
+year: 2021
+name: 0x41414141 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-01-23'
+  end: '2021-01-30'
+statistics:
+  participant_count: 169
+  challenge_count: null
+references:
+- title: CTFtime event 1249
+  url: https://ctftime.org/event/1249/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/0x41414141/2021
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
