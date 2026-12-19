@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: blazctf-2023
+competition_id: blazctf
+year: 2023
+name: BlazCTF 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-12-01'
+  end: '2023-12-03'
+statistics:
+  participant_count: 34
+  challenge_count: null
+references:
+- title: CTFtime event 2145
+  url: https://ctftime.org/event/2145/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BlazCTF/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

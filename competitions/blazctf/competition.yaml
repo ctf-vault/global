@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: blazctf
+name: BlazCTF
+country: GLOBAL
+organizer:
+  name: FuzzLand
+  website: null
+website: https://ctf.blaz.ai/
+description: BlazCTF is a capture-the-flag competition organised by FuzzLand. The archive contains 2 edition(s), from 2023 to 2024.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1005/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2145
+  url: https://ctftime.org/event/2145/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2492
+  url: https://ctftime.org/event/2492/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BlazCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country manually reviewed and corrected.
