@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: rtl-ctf-2021
+competition_id: rtl-ctf
+year: 2021
+name: RTL 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-07-31'
+  end: '2021-08-01'
+statistics:
+  participant_count: 39
+  challenge_count: null
+references:
+- title: CTFtime event 1400
+  url: https://ctftime.org/event/1400/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RTL/2021
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

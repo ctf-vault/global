@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: rtl-ctf
+name: RTL
+country: GLOBAL
+organizer:
+  name: RedTeamLounge
+  website: null
+website: https://rtl-ctf.hackarmour.tech/
+description: RTL is a capture-the-flag competition organised by RedTeamLounge. The archive contains 1 edition(s), from 2021 to 2021.
+metadata:
+  established_year: 2021
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/645/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1400
+  url: https://ctftime.org/event/1400/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RTL
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country could not be determined from CTFtime organiser affiliations; classified as global (global).
