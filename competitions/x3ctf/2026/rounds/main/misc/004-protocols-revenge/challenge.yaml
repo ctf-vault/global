@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: x3ctf-2026-main-misc-004
+name: protocols_revenge
+slug: 004-protocols-revenge
+original_name: protocols_revenge
+competition_id: x3ctf
+edition_year: 2026
+division_id: null
+round_id: main
+category: misc
+original_category: misc
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: ffd2d87455d0bc0e2abd00cfe68c692f58117af5
+  original_path: ctfs/x3CTF/2026/misc/protocols_revenge
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

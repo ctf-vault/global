@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: x3ctf
+edition_year: 2026
+division_id: null
+name: Main
+original_name: '2026'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2026-12-04'
+  end: '2026-12-06'
+statistics:
+  challenge_count: 26
+  participant_count: 133
+references:
+- title: CTFtime event 3450
+  url: https://ctftime.org/event/3450/
+  type: third_party_archive
+  accessed: '2026-12-09'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/x3CTF/2026
+  type: third_party_archive
+  accessed: '2026-12-09'
+verification: verified
+notes: null
