@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: intent-ctf
+name: Intent
+country: GLOBAL
+organizer:
+  name: Security Research Summit (SRS)
+  website: null
+website: https://ctf.intentsummit.org/
+description: Intent is a capture-the-flag competition organised by Security Research Summit (SRS). The archive contains 1 edition(s), from 2021 to 2021.
+metadata:
+  established_year: 2021
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/672/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1454
+  url: https://ctftime.org/event/1454/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Intent
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country could not be determined from CTFtime organiser affiliations; classified as global (global).
