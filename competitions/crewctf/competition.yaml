@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: crewctf
+name: CrewCTF
+country: GLOBAL
+organizer:
+  name: thehackerscrew
+  website: null
+website: https://2025.crewc.tf/
+description: CrewCTF is a capture-the-flag competition organised by thehackerscrew. The archive contains 3 edition(s), from 2023 to 2025.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/738/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2032
+  url: https://ctftime.org/event/2032/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2223
+  url: https://ctftime.org/event/2223/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2704
+  url: https://ctftime.org/event/2704/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CrewCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country manually reviewed and corrected.
