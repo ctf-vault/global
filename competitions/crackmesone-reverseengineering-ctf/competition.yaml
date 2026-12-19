@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: crackmesone-reverseengineering-ctf
+name: Crackmes.oneReverseEngineering
+country: GLOBAL
+organizer:
+  name: crackmes.one
+  website: null
+website: https://ctf.crackmes.one/
+description: Crackmes.oneReverseEngineering is a capture-the-flag competition organised by crackmes.one. The archive contains 1 edition(s), from 2026 to 2026.
+metadata:
+  established_year: 2026
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1414/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3014
+  url: https://ctftime.org/event/3014/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Crackmes.oneReverseEngineering
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country could not be determined from CTFtime organiser affiliations; classified as global (global).
