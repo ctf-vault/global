@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: asean-starquest-ctf
+edition_year: 2026
+division_id: null
+name: Main
+original_name: null
+sequence: 1
+type: other
+delivery: online
+description: Individual online Jeopardy-style competition on 19 December 2026, 09:00-16:00 Bangkok time (GMT+7), with an opening briefing at 08:45-09:00 and a write-up session and awards from 16:00.
+dates:
+  start: '2026-12-19'
+  end: '2026-12-19'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: 'Registration Open Now: ASEAN StarQuest CTF'
+  url: https://ajccbc.ncsa.or.th/announcement-asean-starquest-ctf/
+  type: organizer_announcement
+  accessed: '2026-12-19'
+- title: ASEAN StarQuest CTF 2026 write-ups by zham
+  url: https://github.com/zhameersheraz/ASEAN-StarQuest-2026-Writeups
+  type: writeup
+  accessed: '2026-12-19'
+verification: corroborated
+notes: The organizer described a single competition with no qualifier or final stage, so this record uses the main round. Third-party write-ups group challenges under cryptography, steganography, forensics, mobile security, reverse engineering and web; challenge records were imported from that source, with the two web challenges recorded as metadata-only.

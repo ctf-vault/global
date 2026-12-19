@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: asean-starquest-ctf-2026
+competition_id: asean-starquest-ctf
+year: 2026
+name: ASEAN StarQuest CTF 2026
+status: completed
+verification: corroborated
+dates:
+  start: '2026-12-19'
+  end: '2026-12-19'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: 'Registration Open Now: ASEAN StarQuest CTF'
+  url: https://ajccbc.ncsa.or.th/announcement-asean-starquest-ctf/
+  type: organizer_announcement
+  accessed: '2026-12-19'
+- title: Official Rules — ASEAN StarQuest CTF 2026
+  url: https://ajccbc-ctf.armstrongtechs.com/files/b5fbeb2c34fba35ccb6d52a7c3918475/Official_Rules_ASEAN_StarQuest_2026.pdf
+  type: official_website
+  accessed: '2026-12-19'
+- title: ASEAN StarQuest CTF 2026 write-ups by zham
+  url: https://github.com/zhameersheraz/ASEAN-StarQuest-2026-Writeups
+  type: writeup
+  accessed: '2026-12-19'
+challenge_materials_imported: true
+notes: Individual online Jeopardy competition held 09:00-16:00 Bangkok time (GMT+7) on 19 December 2026, with an opening briefing at 08:45-09:00 and a write-up session and awards from 16:00. Sixteen challenge records were created from a third-party write-up set; 14 include original files and the two web challenges are metadata-only because no files were published. The 16-challenge figure is not an official organizer count.

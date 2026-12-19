@@ -1,0 +1,67 @@
+schema_version: '1.0'
+id: asean-starquest-ctf-2026-main-crypto-002
+name: Ticket Sentinel
+slug: 002-ticket-sentinel
+original_name: Ticket Sentinel
+competition_id: asean-starquest-ctf
+edition_year: 2026
+division_id: null
+round_id: main
+category: crypto
+original_category: '[ASEAN] Cryptography'
+description: null
+difficulty:
+  value: 200
+  source: archive_curator
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: asean-starquest-ctf-2026-zham-writeups
+  source_type: git
+  repository: https://github.com/zhameersheraz/ASEAN-StarQuest-2026-Writeups
+  commit: bbb314da5e60016efdfcf8502de882d787c2fcf1
+  original_path: challenge/intercepted_tickets.json
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: intercepted_tickets.json
+    algorithm: sha256
+    value: dcabf3835906fb8343c21235bf775547dc93d2a795960ab42cdc4b6c6f3a53d1
+  - path: dispatch_service.py
+    algorithm: sha256
+    value: c103d4852ced1d9191f7e9072ca02ac6b55511be6373849e9b2518640333d21d
+  - path: gf2p128.py
+    algorithm: sha256
+    value: 0b62001e264602d936e3a8b9b31bf1b8b4f6c2892685daed7a9d65b03f60486d
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Write-ups and solver scripts by zhameersheraz (zham).
+  permission_reference: 'Archive maintainer direction, 2026-12-19: archive copies
+    treated as MIT.'
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: 'ASEAN StarQuest CTF 2026 write-up: Ticket Sentinel'
+  url: https://zhameersheraz.github.io/ASEAN-StarQuest-2026-Writeups/writeups/ticket-sentinel.html
+  type: writeup
+  accessed: '2026-12-19'
+- title: Source repository README
+  url: https://github.com/zhameersheraz/ASEAN-StarQuest-2026-Writeups#readme
+  type: other
+  accessed: '2026-12-19'
+verification: corroborated
+notes: 'Name, original category and points come from the third-party write-up index
+  at the recorded commit; no official challenge listing was published. All listed
+  original files are required by the recorded solver. Archive-maintainer direction:
+  archive copies are treated as MIT; the upstream source license remains unknown.'

@@ -1,0 +1,61 @@
+schema_version: '1.0'
+id: asean-starquest-ctf-2026-main-rev-001
+name: Bastion Sentinel
+slug: 001-bastion-sentinel
+original_name: Bastion Sentinel
+competition_id: asean-starquest-ctf
+edition_year: 2026
+division_id: null
+round_id: main
+category: rev
+original_category: '[ASEAN] Reverse Engineering'
+description: null
+difficulty:
+  value: 100
+  source: archive_curator
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: asean-starquest-ctf-2026-zham-writeups
+  source_type: git
+  repository: https://github.com/zhameersheraz/ASEAN-StarQuest-2026-Writeups
+  commit: bbb314da5e60016efdfcf8502de882d787c2fcf1
+  original_path: challenge/bastion_sentinel.zip
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: bastion_sentinel.zip
+    algorithm: sha256
+    value: 29207584d9994a4294be433ad2b98052db9598eab17e2e1ce622164f62dbe13a
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Write-ups and solver scripts by zhameersheraz (zham).
+  permission_reference: 'Archive maintainer direction, 2026-12-19: archive copies
+    treated as MIT.'
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: 'ASEAN StarQuest CTF 2026 write-up: Bastion Sentinel'
+  url: https://zhameersheraz.github.io/ASEAN-StarQuest-2026-Writeups/writeups/bastion-sentinel.html
+  type: writeup
+  accessed: '2026-12-19'
+- title: Source repository README
+  url: https://github.com/zhameersheraz/ASEAN-StarQuest-2026-Writeups#readme
+  type: other
+  accessed: '2026-12-19'
+verification: corroborated
+notes: 'Name, original category and points come from the third-party write-up index
+  at the recorded commit; no official challenge listing was published. Archive-maintainer
+  direction: archive copies are treated as MIT; the upstream source license remains
+  unknown.'
