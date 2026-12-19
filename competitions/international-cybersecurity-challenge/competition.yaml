@@ -1,0 +1,35 @@
+schema_version: '1.0'
+id: international-cybersecurity-challenge
+name: International Cybersecurity Challenge
+country: GLOBAL
+organizer:
+  name: European Union Agency for Cybersecurity (ENISA), together with regional and international organisations
+  website: https://www.enisa.europa.eu/
+website: https://icc.ecsc.eu/
+description: The International Cybersecurity Challenge is a global CTF event for young players, organised by ENISA with regional and international organisations and contested by regional teams representing more than 80 countries.
+metadata:
+  established_year: 2022
+  recurring: true
+  formats:
+  - jeopardy
+  - attack-defense
+status: active
+verification: corroborated
+references:
+- title: International Cybersecurity Challenge official site
+  url: https://icc.ecsc.eu/
+  type: official_website
+  accessed: '2026-12-19'
+- title: About the International Cybersecurity Challenge
+  url: https://icc.ecsc.eu/about
+  type: official_website
+  accessed: '2026-12-19'
+- title: ICC past editions
+  url: https://icc.ecsc.eu/past-editions
+  type: official_website
+  accessed: '2026-12-19'
+- title: ICC teams and organisers
+  url: https://icc.ecsc.eu/teams
+  type: official_website
+  accessed: '2026-12-19'
+notes: First held in Athens in 2022. The official site describes a global CTF with Jeopardy and Attack and Defence components, eight regional teams and more than 80 participating countries. No challenge materials have been imported.

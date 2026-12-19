@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: international-cybersecurity-challenge-2026
+competition_id: international-cybersecurity-challenge
+year: 2026
+name: International Cybersecurity Challenge 2026
+status: unknown
+verification: corroborated
+dates:
+  start: '2026-05-18'
+  end: '2026-05-21'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: ICC 2026 official listing
+  url: https://icc.ecsc.eu/
+  type: official_website
+  accessed: '2026-12-19'
+- title: ICC 2026 official event site
+  url: https://icc2026.au/
+  type: official_website
+  accessed: '2026-12-19'
+challenge_materials_imported: false
+notes: The official site lists 18-21 May 2026 in Gold Coast, Australia. No post-event results page was available at research time, so the lifecycle status is unknown.
