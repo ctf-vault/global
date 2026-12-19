@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: human-vs-machine-ctf
+name: Human vs Machine
+country: GLOBAL
+organizer:
+  name: Little Hot Peppers
+  website: null
+website: https://ctf.openpandora.tech/
+description: Human vs Machine is a capture-the-flag competition organised by Little Hot Peppers. The archive contains 1 edition(s), from 2026 to 2026.
+metadata:
+  established_year: 2026
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1773/
+  type: third_party_archive
+  accessed: '2026-12-09'
+- title: CTFtime event 3519
+  url: https://ctftime.org/event/3519/
+  type: third_party_archive
+  accessed: '2026-12-09'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HumanVsMachine
+  type: third_party_archive
+  accessed: '2026-12-09'
+notes: Country could not be determined from CTFtime organiser affiliations; classified as global.

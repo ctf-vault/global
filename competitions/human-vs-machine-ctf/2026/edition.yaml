@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: human-vs-machine-ctf-2026
+competition_id: human-vs-machine-ctf
+year: 2026
+name: Human vs Machine 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-12-05'
+  end: '2026-12-07'
+statistics:
+  participant_count: 39
+  challenge_count: null
+references:
+- title: CTFtime event 3519
+  url: https://ctftime.org/event/3519/
+  type: third_party_archive
+  accessed: '2026-12-09'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HumanVsMachine/2026
+  type: third_party_archive
+  accessed: '2026-12-09'
+challenge_materials_imported: true
+notes: null

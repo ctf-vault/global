@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: human-vs-machine-ctf-2026-main-misc-016
+name: purged_messages
+slug: 016-purged-messages
+original_name: purged_messages
+competition_id: human-vs-machine-ctf
+edition_year: 2026
+division_id: null
+round_id: main
+category: misc
+original_category: misc
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 3124a84aa472a3266af7bf189702b10b327bc769
+  original_path: ctfs/HumanVsMachine/2026/misc/purged_messages
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null
