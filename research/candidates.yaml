@@ -1,2 +1,67 @@
-schema_version: "1.0"
-candidates: []
+schema_version: '1.0'
+
+candidates:
+- name: Asian Cyber Security Challenge
+  possible_id: asian-cybersecurity-challenge
+  status: needs_scope_review
+  reason: ICC lists ACSC as Asia's regional team and names several national organisers, but standalone ACSC CTF editions and challenge sources still need a separate inventory.
+  next_steps:
+  - Identify official ACSC edition pages and dates.
+  - Confirm whether qualifier challenges are published with redistribution permission.
+  references:
+  - title: ICC teams and organisers
+    url: https://icc.ecsc.eu/teams
+    type: official_website
+    accessed: '2026-12-19'
+  - title: ACSC website linked from ICC
+    url: https://acsc.asia
+    type: official_website
+    accessed: '2026-12-19'
+- name: CyberLATAM Team
+  possible_id: cyberlatam
+  status: needs_scope_review
+  reason: ICC identifies CyberLATAM as the Latin America and Caribbean regional team, but the standalone regional qualifier competition and its editions are not yet documented here.
+  next_steps:
+  - Establish the official regional qualifier event identity.
+  - Collect edition-specific dates and organiser evidence.
+  references:
+  - title: ICC teams and organisers
+    url: https://icc.ecsc.eu/teams
+    type: official_website
+    accessed: '2026-12-19'
+  - title: CyberLATAM official site
+    url: https://icclatinoamerica.org/
+    type: official_website
+    accessed: '2026-12-19'
+- name: African Region to International Cybersecurity Challenge
+  possible_id: african-region-international-cybersecurity-challenge
+  status: needs_scope_review
+  reason: ICC names AFRICC as the African regional team and identifies a university organiser, but a distinct CTF series and edition records still need verification.
+  next_steps:
+  - Confirm whether AFRICC runs a separately named CTF series.
+  - Collect edition dates and challenge-source information.
+  references:
+  - title: ICC teams and organisers
+    url: https://icc.ecsc.eu/teams
+    type: official_website
+    accessed: '2026-12-19'
+  - title: AFRICC website linked from ICC
+    url: https://africaricc.org/
+    type: official_website
+    accessed: '2026-12-19'
+- name: Open European Cyber Security Challenge
+  possible_id: open-ecsc
+  status: needs_scope_review
+  reason: Official ECSC and ICC pages cite openECSC as a qualifier example, but its organiser relationship, edition history and challenge availability need confirmation before creating a separate competition record.
+  next_steps:
+  - Verify the organiser of each openECSC edition.
+  - Determine whether openECSC is a qualifier round of ECSC or a separate competition.
+  references:
+  - title: ECSC description of the international challenge format
+    url: https://ecsc.eu/icc
+    type: official_website
+    accessed: '2026-12-19'
+  - title: openECSC 2024
+    url: https://open.ecsc2024.it/
+    type: official_website
+    accessed: '2026-12-19'

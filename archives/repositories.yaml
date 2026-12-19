@@ -2,4 +2,49 @@
 # Copy items from templates/archive.yaml into repositories.
 # A registry entry is not permission to redistribute its contents.
 schema_version: "1.0"
-repositories: []
+repositories:
+- schema_version: '1.0'
+  id: asean-starquest-ctf-2026-zham-writeups
+  name: ASEAN StarQuest CTF 2026 write-ups by zham
+  source:
+    type: github
+    url: https://github.com/zhameersheraz/ASEAN-StarQuest-2026-Writeups
+    owner: zhameersheraz
+    repository: ASEAN-StarQuest-2026-Writeups
+    branch: main
+    commit: bbb314da5e60016efdfcf8502de882d787c2fcf1
+    path: null
+  competition_id: asean-starquest-ctf
+  edition_year: 2026
+  round_id: main
+  maintainer:
+    type: person
+    name: zhameersheraz
+    url: https://github.com/zhameersheraz
+  access:
+    visibility: public
+    access_date: '2026-12-19'
+  content_types:
+  - challenge_materials
+  - writeups
+  - solutions
+  challenge_count: null
+  categories:
+  - crypto
+  - stego
+  - forensics
+  - mobile
+  - rev
+  - web
+  verification:
+    status: verified
+    last_checked: '2026-12-19'
+  licensing:
+    declared_license: null
+    redistribution: permitted
+  references:
+  - title: Repository README
+    url: https://github.com/zhameersheraz/ASEAN-StarQuest-2026-Writeups#readme
+    type: other
+    accessed: '2026-12-19'
+  notes: Public third-party repository with 16 write-ups, solver scripts and challenge archives. No upstream license or redistribution statement was found; challenge files and solvers were copied after explicit archive-maintainer authorization, and archive copies are treated as MIT by archive-maintainer direction. The two web challenges have no files in this source. The official event site is https://ajccbc-ctf.armstrongtechs.com/.
