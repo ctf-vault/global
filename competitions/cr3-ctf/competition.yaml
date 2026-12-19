@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: cr3-ctf
+name: cr3
+country: GLOBAL
+organizer:
+  name: cr3.mov
+  website: null
+website: https://2024.cr3c.tf/
+description: cr3 is a capture-the-flag competition organised by cr3.mov. The archive contains 1 edition(s), from 2024 to 2024.
+metadata:
+  established_year: 2024
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1074/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2288
+  url: https://ctftime.org/event/2288/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/cr3
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country could not be determined from CTFtime organiser affiliations; classified as global (global).
