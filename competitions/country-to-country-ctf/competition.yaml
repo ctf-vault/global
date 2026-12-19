@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: country-to-country-ctf
+name: Country-to-Country CTF
+country: GLOBAL
+organizer:
+  name: International Cyber Security Center of Excellence (INCS-CoE)
+  website: https://incs-coe.org/
+website: https://www.c2c-ctf.org/
+description: Country-to-Country CTF is an international student competition in which participants from different countries form teams and solve Capture the Flag challenges together.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: corroborated
+references:
+- title: INCS-CoE C2C CTF 2020 announcement
+  url: https://incs-coe.org/c2c-country2country-ctf-capture-the-flag/
+  type: organizer_announcement
+  accessed: '2026-12-19'
+- title: INCS-CoE C2C CTF 2022 announcement
+  url: https://incs-coe.org/c2c-country-2-country-ctf-2022/
+  type: organizer_announcement
+  accessed: '2026-12-19'
+- title: INCS-CoE C2C CTF 2025 announcement
+  url: https://incs-coe.org/2025-c2c-country-2-country-ctf-capture-the-flag/
+  type: organizer_announcement
+  accessed: '2026-12-19'
+- title: INCS-CoE C2C CTF 2026 announcement
+  url: https://incs-coe.org/indonesia-2026-country-2-country-c2c-capture-the-flag-ctf/
+  type: organizer_announcement
+  accessed: '2026-12-19'
+notes: INCS-CoE began the C2C CTF in 2020 as a five-year international university competition plan. No challenge materials have been imported.

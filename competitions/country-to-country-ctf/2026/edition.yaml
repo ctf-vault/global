@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: country-to-country-ctf-2026
+competition_id: country-to-country-ctf
+year: 2026
+name: Country-to-Country CTF 2026
+status: unknown
+verification: corroborated
+dates:
+  start: '2026-08-10'
+  end: '2026-08-14'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Indonesia 2026 Country-to-Country CTF announcement
+  url: https://incs-coe.org/indonesia-2026-country-2-country-c2c-capture-the-flag-ctf/
+  type: organizer_announcement
+  accessed: '2026-12-19'
+- title: C2C CTF 2026 official site
+  url: https://c2c-ctf2026.ui.ac.id/
+  type: official_website
+  accessed: '2026-12-19'
+challenge_materials_imported: false
+notes: The organiser lists a final round at the University of Indonesia in Bali from 10-14 August 2026. No post-event results page was available at research time, so the lifecycle status is unknown.

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: final
+competition_id: country-to-country-ctf
+edition_year: 2026
+division_id: null
+name: C2C CTF 2026 Final
+original_name: null
+sequence: 1
+type: final
+delivery: onsite
+description: International student final hosted by the University of Indonesia in Bali.
+dates:
+  start: '2026-08-10'
+  end: '2026-08-14'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: Indonesia 2026 Country-to-Country CTF announcement
+  url: https://incs-coe.org/indonesia-2026-country-2-country-c2c-capture-the-flag-ctf/
+  type: organizer_announcement
+  accessed: '2026-12-19'
+verification: corroborated
+notes: Earlier C2C editions used online or in-person finals; the 2026 organiser announcement specifically records this onsite final.
