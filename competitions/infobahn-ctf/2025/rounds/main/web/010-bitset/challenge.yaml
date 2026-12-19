@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: infobahn-ctf-2025-main-web-010
+name: bitset
+slug: 010-bitset
+original_name: bitset
+competition_id: infobahn-ctf
+edition_year: 2025
+division_id: null
+round_id: main
+category: web
+original_category: web
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/Infobahn/2025/web/bitset
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null
