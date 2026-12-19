@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: overthewireadventbonanza-ctf
+name: OverTheWire Advent Bonanza
+country: GLOBAL
+organizer:
+  name: OverTheWire
+  website: null
+website: https://advent2021.overthewire.org/
+description: OverTheWire Advent Bonanza is a capture-the-flag competition organised by OverTheWire. The archive contains 2 edition(s), from 2018 to 2021.
+metadata:
+  established_year: 2018
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/276/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 721
+  url: https://ctftime.org/event/721/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1503
+  url: https://ctftime.org/event/1503/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/OverTheWireAdventBonanza
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country could not be determined from CTFtime organiser affiliations; classified as global (global).
